@@ -45,18 +45,10 @@ in longer sequences.
 Final Project – Mechanistic Interpretability of GPT-2 Under Syntactic Perturbation
 
 Conducted a mechanistic interpretability study on GPT-2 Small to analyze how syntactic structure is encoded in transformer language models. Trained and compared two GPT-2 models on datasets with different word order 
-structures: standard Subject-Verb-Object (SVO) and syntactically perturbed Subject-Object-Verb (SOV).
-
-To establish behavioral baselines, trained Laplace-smoothed trigram models on both datasets and evaluated perplexity across models. Results showed that surface-level performance remained nearly identical across 
-syntactic variations, suggesting that perplexity alone does not capture differences in internal representation or computation.
-
+structures: standard Subject-Verb-Object (SVO) and syntactically perturbed Subject-Object-Verb (SOV). To establish behavioral baselines, trained Laplace-smoothed trigram models on both datasets and evaluated perplexity across models. Results showed that surface-level performance remained nearly identical across syntactic variations, suggesting that perplexity alone does not capture differences in internal representation or computation.
 Performed in-depth interpretability analysis using multiple techniques. Logit lens probing was used to trace token-level predictions across layers, revealing similar output tendencies at verb positions regardless of 
 syntactic structure. Attention pattern analysis showed that models trained on natural language developed localized object-to-verb attention circuits, while models trained on altered syntax exhibited more diffuse 
-attention distributions across layers.
-
-Direct Logit Attribution further revealed that models trained on natural word order formed highly efficient predictive hubs concentrated in specific attention heads, particularly in mid-layer representations. 
-In contrast, models trained on perturbed syntax distributed predictive responsibility more evenly across layers, resulting in less centralized and less efficient internal computation. These findings demonstrate
-that structurally similar outputs can arise from fundamentally different internal reasoning mechanisms.
+attention distributions across layers. Direct Logit Attribution further revealed that models trained on natural word order formed highly efficient predictive hubs concentrated in specific attention heads, particularly in mid-layer representations. In contrast, models trained on perturbed syntax distributed predictive responsibility more evenly across layers, resulting in less centralized and less efficient internal computation. These findings demonstrate that structurally similar outputs can arise from fundamentally different internal reasoning mechanisms.
 
 
 
